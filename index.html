@@ -1,90 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Khooshbu Bhusakhare | Quality Analyst</title>
 
-  <meta name="description"
-        content="Khooshbu Bhusakhare - Quality Analyst with experience in Manual and Automation Testing, Selenium, Java, JMeter, Postman, MySQL, JIRA, TestRail and Zephyr.">
+  <meta
+    name="description"
+    content="Khooshbu Bhusakhare - Quality Analyst | Manual and Automation Testing, Selenium, JMeter, Postman, MySQL, JIRA, TestRail."
+  />
 
   <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-
-  <link rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
-        rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
 
   <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-        rel="stylesheet">
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
 
   <style>
 
-    /* =========================================
-       ROOT VARIABLES
-    ========================================= */
+    /* =====================================================
+       GLOBAL
+    ===================================================== */
 
     :root {
-
       --primary: #00f5a0;
-      --primary-dark: #00c77d;
+      --primary-dark: #00c97c;
+      --blue: #4388ff;
+      --pink: #ff4d9d;
 
-      --secondary: #4facfe;
-      --accent: #ff4ecd;
-
-      --dark: #070b1d;
-      --dark-light: #0d132b;
+      --bg: #060a1a;
+      --bg-secondary: #0b1025;
 
       --text: #ffffff;
-      --muted: #9aa4c2;
+      --muted: #9ba5c2;
 
-      --card: rgba(255, 255, 255, 0.04);
-
+      --card: rgba(255, 255, 255, 0.045);
       --border: rgba(255, 255, 255, 0.10);
-
-      --shadow:
-        0 20px 60px rgba(0, 0, 0, 0.35);
     }
-
-
-    /* =========================================
-       LIGHT MODE
-    ========================================= */
-
-    body.light-mode {
-
-      --primary: #00a86b;
-      --primary-dark: #008c59;
-
-      --secondary: #0066cc;
-      --accent: #c00075;
-
-      --dark: #f5f7fb;
-      --dark-light: #ffffff;
-
-      --text: #111827;
-      --muted: #64748b;
-
-      --card: rgba(0, 0, 0, 0.035);
-
-      --border: rgba(0, 0, 0, 0.10);
-
-      --shadow:
-        0 20px 50px rgba(0, 0, 0, 0.10);
-    }
-
-
-    /* =========================================
-       GLOBAL
-    ========================================= */
 
     * {
       margin: 0;
@@ -94,3365 +53,1766 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 80px;
     }
 
     body {
-
-      font-family: 'Poppins', sans-serif;
-
-      background:
-        radial-gradient(
-          circle at 10% 10%,
-          rgba(0, 245, 160, 0.08),
-          transparent 30%
-        ),
-
-        radial-gradient(
-          circle at 90% 80%,
-          rgba(79, 172, 254, 0.08),
-          transparent 30%
-        ),
-
-        var(--dark);
-
+      font-family: "Poppins", sans-serif;
+      background: var(--bg);
       color: var(--text);
-
       overflow-x: hidden;
-
       line-height: 1.7;
     }
-
 
     a {
       text-decoration: none;
     }
 
+    /* =====================================================
+       BACKGROUND
+    ===================================================== */
 
-    /* =========================================
-       BACKGROUND GRID
-    ========================================= */
-
-    .grid-background {
-
+    body::before {
+      content: "";
       position: fixed;
-
       inset: 0;
-
       z-index: -5;
 
+      background:
+        radial-gradient(
+          circle at 10% 20%,
+          rgba(0, 245, 160, 0.12),
+          transparent 30%
+        ),
+        radial-gradient(
+          circle at 90% 70%,
+          rgba(67, 136, 255, 0.12),
+          transparent 30%
+        ),
+        var(--bg);
+    }
+
+    .grid-background {
+      position: fixed;
+      inset: 0;
+      z-index: -4;
       pointer-events: none;
 
-      opacity: 0.25;
-
       background-image:
-
         linear-gradient(
-          rgba(0, 245, 160, 0.04) 1px,
+          rgba(255, 255, 255, 0.025) 1px,
           transparent 1px
         ),
-
         linear-gradient(
           90deg,
-          rgba(0, 245, 160, 0.04) 1px,
+          rgba(255, 255, 255, 0.025) 1px,
           transparent 1px
         );
 
       background-size: 50px 50px;
     }
 
-
-    /* =========================================
-       FLOATING ORBS
-    ========================================= */
-
-    .orb {
-
+    .glow {
       position: fixed;
-
       border-radius: 50%;
-
       filter: blur(100px);
-
       pointer-events: none;
-
-      z-index: -4;
-
-      opacity: 0.15;
+      z-index: -3;
+      opacity: 0.25;
     }
 
-    .orb-1 {
-
-      width: 350px;
-
-      height: 350px;
-
+    .glow-one {
+      width: 300px;
+      height: 300px;
       background: var(--primary);
-
-      top: -150px;
-
-      left: -150px;
+      top: -100px;
+      left: -100px;
     }
 
-    .orb-2 {
-
+    .glow-two {
       width: 350px;
-
       height: 350px;
-
-      background: var(--secondary);
-
-      bottom: -150px;
-
-      right: -150px;
+      background: var(--blue);
+      right: -120px;
+      bottom: -120px;
     }
 
-
-    /* =========================================
+    /* =====================================================
        NAVBAR
-    ========================================= */
+    ===================================================== */
 
     .navbar {
-
       padding: 18px 0;
-
-      transition: all 0.3s ease;
-
-      background: transparent;
+      background: rgba(6, 10, 26, 0.75);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      transition: 0.3s ease;
     }
-
 
     .navbar.scrolled {
-
-      background:
-        rgba(7, 11, 29, 0.90);
-
-      backdrop-filter: blur(20px);
-
-      box-shadow:
-        0 10px 40px rgba(0, 0, 0, 0.25);
+      background: rgba(6, 10, 26, 0.95);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.3);
     }
-
-
-    body.light-mode .navbar.scrolled {
-
-      background:
-        rgba(255, 255, 255, 0.90);
-    }
-
 
     .navbar-brand {
-
       font-size: 24px;
-
       font-weight: 900;
-
-      color: var(--text) !important;
-
+      color: white !important;
       letter-spacing: -1px;
     }
 
-
-    .brand-dot {
-
+    .navbar-brand span {
       color: var(--primary);
     }
 
-
     .nav-link {
-
-      color: var(--muted) !important;
-
+      color: #aeb7d0 !important;
       font-size: 13px;
-
       font-weight: 600;
-
       text-transform: uppercase;
-
       letter-spacing: 1px;
-
       margin-left: 25px;
-
-      transition: 0.3s;
-
       position: relative;
     }
 
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--primary);
+      transition: 0.3s ease;
+    }
 
     .nav-link:hover {
-
       color: var(--primary) !important;
     }
 
-
-    .nav-link::after {
-
-      content: '';
-
-      position: absolute;
-
-      width: 0;
-
-      height: 2px;
-
-      bottom: 0;
-
-      left: 25px;
-
-      background: var(--primary);
-
-      transition: 0.3s;
-    }
-
-
     .nav-link:hover::after {
-
-      width: calc(100% - 25px);
+      width: 100%;
     }
 
-
-    .theme-toggle {
-
-      width: 42px;
-
-      height: 42px;
-
-      border-radius: 50%;
-
-      border: 1px solid var(--border);
-
-      background: var(--card);
-
-      color: var(--text);
-
-      cursor: pointer;
-
-      margin-left: 20px;
-
-      transition: 0.3s;
-    }
-
-
-    .theme-toggle:hover {
-
-      background: var(--primary);
-
-      color: #000;
-
-      transform: rotate(180deg);
-    }
-
-
-    /* =========================================
+    /* =====================================================
        HERO
-    ========================================= */
+    ===================================================== */
 
     .hero {
-
       min-height: 100vh;
-
+      padding: 130px 0 80px;
       display: flex;
-
       align-items: center;
-
-      padding:
-        130px 0
-        80px;
-
-      position: relative;
     }
-
 
     .hero-content {
-
-      max-width: 650px;
+      position: relative;
+      z-index: 2;
     }
 
-
-    .hero-label {
-
+    .hello-badge {
       display: inline-flex;
-
       align-items: center;
-
       gap: 8px;
 
-      padding: 8px 18px;
+      padding: 9px 18px;
 
-      border-radius: 30px;
-
-      border: 1px solid var(--primary);
+      border: 1px solid rgba(0,245,160,0.5);
+      border-radius: 50px;
 
       color: var(--primary);
+      background: rgba(0,245,160,0.06);
 
       font-size: 12px;
-
       font-weight: 700;
-
+      letter-spacing: 2px;
       text-transform: uppercase;
 
-      letter-spacing: 2px;
-
       margin-bottom: 25px;
-
-      background: rgba(0, 245, 160, 0.05);
     }
-
 
     .hero-title {
-
-      font-size:
-        clamp(45px, 7vw, 85px);
-
-      line-height: 1.05;
-
+      font-size: clamp(48px, 7vw, 82px);
       font-weight: 900;
-
+      line-height: 1.05;
       letter-spacing: -3px;
-
       margin-bottom: 25px;
     }
 
-
     .gradient-text {
-
-      background:
-        linear-gradient(
-          135deg,
-          var(--primary),
-          var(--secondary),
-          var(--accent)
-        );
+      background: linear-gradient(
+        90deg,
+        var(--primary),
+        var(--blue),
+        var(--pink)
+      );
 
       -webkit-background-clip: text;
-
       -webkit-text-fill-color: transparent;
-
-      background-clip: text;
     }
 
-
     .hero-subtitle {
-
       font-size: 22px;
-
-      color: var(--muted);
-
-      font-weight: 500;
-
+      font-weight: 600;
+      color: #c4cbe0;
       margin-bottom: 20px;
     }
 
-
     .hero-description {
-
-      color: var(--muted);
-
-      font-size: 15px;
-
-      line-height: 1.9;
-
       max-width: 620px;
-
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.9;
       margin-bottom: 35px;
     }
 
-
-    .highlight {
-
+    .hero-description strong {
       color: var(--primary);
-
-      font-weight: 700;
     }
 
+    /* Buttons */
 
-    /* =========================================
-       BUTTONS
-    ========================================= */
-
-    .btn-primary-custom {
-
-      display: inline-flex;
-
-      align-items: center;
-
-      justify-content: center;
-
-      padding: 14px 28px;
-
-      background: var(--primary);
-
-      color: #06120d;
-
-      border-radius: 8px;
-
-      font-size: 13px;
-
-      font-weight: 800;
-
-      letter-spacing: 1px;
-
-      text-transform: uppercase;
-
-      border: none;
-
-      transition: 0.3s;
-    }
-
-
-    .btn-primary-custom:hover {
-
-      transform: translateY(-4px);
-
-      color: #06120d;
-
-      box-shadow:
-        0 15px 35px
-        rgba(0, 245, 160, 0.25);
-    }
-
-
-    .btn-outline-custom {
-
-      display: inline-flex;
-
-      align-items: center;
-
-      justify-content: center;
-
-      padding: 13px 28px;
-
-      border: 1px solid var(--border);
-
-      color: var(--text);
-
-      border-radius: 8px;
-
-      font-size: 13px;
-
-      font-weight: 800;
-
-      letter-spacing: 1px;
-
-      text-transform: uppercase;
-
-      transition: 0.3s;
-    }
-
-
-    .btn-outline-custom:hover {
-
-      color: var(--primary);
-
-      border-color: var(--primary);
-
-      transform: translateY(-4px);
-    }
-
-
-    /* =========================================
-       PROFILE AREA
-    ========================================= */
-
-    .profile-container {
-
+    .hero-buttons {
       display: flex;
-
-      flex-direction: column;
-
-      align-items: center;
-
-      justify-content: center;
-
-      position: relative;
+      gap: 15px;
+      flex-wrap: wrap;
     }
 
-
-    .profile-frame {
-
-      width: 370px;
-
-      height: 460px;
-
-      padding: 5px;
-
-      border-radius: 25px;
-
-      background:
-        linear-gradient(
-          135deg,
-          var(--primary),
-          var(--secondary),
-          var(--accent)
-        );
-
-      box-shadow:
-        0 0 50px
-        rgba(0, 245, 160, 0.15),
-
-        var(--shadow);
-
-      position: relative;
+    .btn-main {
+      padding: 14px 28px;
+      background: var(--primary);
+      color: #03140d;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: 0.3s ease;
     }
 
+    .btn-main:hover {
+      color: #03140d;
+      transform: translateY(-4px);
+      box-shadow: 0 15px 35px rgba(0,245,160,0.25);
+    }
 
-    .profile-image {
+    .btn-secondary {
+      padding: 14px 28px;
+      color: white;
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      color: var(--primary);
+      border-color: var(--primary);
+      transform: translateY(-4px);
+    }
+
+    /* =====================================================
+       PROFILE AREA
+       IMPORTANT: IMAGE IS ONLY INSIDE THIS CARD
+    ===================================================== */
+
+    .profile-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 440px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* Main photo card */
+
+    .profile-card {
+      position: relative;
 
       width: 100%;
+      height: 480px;
 
-      height: 100%;
-
-      background: var(--dark-light);
-
-      border-radius: 21px;
+      border-radius: 30px;
 
       overflow: hidden;
 
-      position: relative;
+      background:
+        linear-gradient(
+          145deg,
+          rgba(0,245,160,0.15),
+          rgba(67,136,255,0.10)
+        );
+
+      border: 1px solid rgba(255,255,255,0.12);
+
+      box-shadow:
+        0 30px 80px rgba(0,0,0,0.45),
+        0 0 60px rgba(0,245,160,0.08);
     }
 
+    /*
+      VERY IMPORTANT:
+      The image is restricted to the profile card.
+      It will NOT become the full page background.
+    */
 
-    .profile-image::after {
+    .profile-card img {
+      position: absolute !important;
 
-      content: '';
+      top: 0 !important;
+      left: 0 !important;
+
+      width: 100% !important;
+      height: 100% !important;
+
+      max-width: none !important;
+      max-height: none !important;
+
+      object-fit: cover !important;
+
+      display: block !important;
+
+      border-radius: 0 !important;
+
+      z-index: 1;
+    }
+
+    /* Image overlay */
+
+    .profile-card::after {
+      content: "";
 
       position: absolute;
-
       inset: 0;
+
+      z-index: 2;
 
       background:
         linear-gradient(
           to top,
-          rgba(0, 0, 0, 0.35),
-          transparent 40%
+          rgba(6,10,26,0.9) 0%,
+          rgba(6,10,26,0.15) 45%,
+          transparent 70%
         );
 
       pointer-events: none;
     }
 
+    /* Profile bottom information */
 
-    .profile-image img {
+    .profile-info {
+      position: absolute;
 
-      width: 100%;
+      left: 25px;
+      right: 25px;
+      bottom: 25px;
 
-      height: 100%;
+      z-index: 3;
 
-      object-fit: cover;
+      padding: 18px;
 
-      object-position: center top;
+      border-radius: 15px;
 
-      display: block;
+      background: rgba(6,10,26,0.72);
 
-      transition: transform 0.6s ease;
+      backdrop-filter: blur(15px);
+
+      border: 1px solid rgba(255,255,255,0.12);
     }
 
-
-    .profile-frame:hover
-    .profile-image img {
-
-      transform: scale(1.04);
+    .profile-info h3 {
+      font-size: 20px;
+      margin-bottom: 3px;
+      font-weight: 800;
     }
 
-
-    /* =========================================
-       PROFILE STATS
-    ========================================= */
-
-    .profile-stats {
-
-      display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
-      gap: 12px;
-
-      width: 370px;
-
-      margin-top: 20px;
+    .profile-info p {
+      margin: 0;
+      color: var(--primary);
+      font-size: 13px;
+      font-weight: 600;
     }
 
+    /* Floating QA badge */
 
-    .stat-box {
+    .qa-badge {
+      position: absolute;
+      z-index: 5;
 
-      text-align: center;
+      padding: 12px 18px;
 
-      padding: 14px 8px;
+      background: rgba(10,15,35,0.9);
 
-      border:
-        1px solid
-        var(--border);
+      border: 1px solid rgba(0,245,160,0.35);
 
       border-radius: 12px;
 
-      background:
-        var(--card);
+      backdrop-filter: blur(12px);
 
-      backdrop-filter:
-        blur(10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
 
-      transition: 0.3s;
+      font-size: 12px;
+      font-weight: 700;
     }
 
-
-    .stat-box:hover {
-
-      transform: translateY(-5px);
-
-      border-color:
-        var(--primary);
-
-      box-shadow:
-        0 10px 30px
-        rgba(0, 245, 160, 0.10);
+    .qa-badge span {
+      color: var(--primary);
     }
 
-
-    .stat-number {
-
-      display: block;
-
-      font-size: 22px;
-
-      font-weight: 800;
-
-      color:
-        var(--primary);
+    .badge-one {
+      top: 40px;
+      left: -20px;
     }
 
-
-    .stat-label {
-
-      display: block;
-
-      color: var(--muted);
-
-      font-size: 10px;
-
-      text-transform: uppercase;
-
-      letter-spacing: 0.5px;
+    .badge-two {
+      right: -20px;
+      top: 180px;
     }
 
-
-    /* =========================================
-       SECTIONS
-    ========================================= */
-
-    section {
-
-      padding: 100px 0;
-
-      position: relative;
+    .badge-three {
+      left: -20px;
+      bottom: 80px;
     }
 
+    /* Experience stats */
 
-    .section-header {
+    .profile-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .stat-box {
+      padding: 15px 10px;
 
       text-align: center;
 
-      max-width: 700px;
+      background: rgba(255,255,255,0.04);
 
-      margin:
-        0 auto
-        60px;
+      border: 1px solid rgba(255,255,255,0.08);
+
+      border-radius: 12px;
     }
 
-
-    .section-number {
-
+    .stat-number {
+      display: block;
       color: var(--primary);
+      font-size: 24px;
+      font-weight: 900;
+    }
 
-      font-size: 12px;
-
-      font-weight: 700;
-
-      letter-spacing: 3px;
-
+    .stat-label {
+      display: block;
+      color: var(--muted);
+      font-size: 10px;
       text-transform: uppercase;
+      letter-spacing: 1px;
+    }
 
+    /* =====================================================
+       SECTIONS
+    ===================================================== */
+
+    section:not(.hero) {
+      padding: 100px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 60px;
+    }
+
+    .section-label {
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      text-transform: uppercase;
       margin-bottom: 10px;
     }
 
-
     .section-title {
-
-      font-size:
-        clamp(32px, 5vw, 48px);
-
+      font-size: clamp(32px, 5vw, 50px);
       font-weight: 900;
-
       margin-bottom: 15px;
     }
 
-
-    .section-subtitle {
-
+    .section-description {
       color: var(--muted);
-
       font-size: 15px;
     }
 
-
-    /* =========================================
+    /* =====================================================
        SKILLS
-    ========================================= */
+    ===================================================== */
 
     .skills-grid {
-
       display: grid;
-
-      grid-template-columns:
-        repeat(auto-fit, minmax(180px, 1fr));
-
+      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
     }
 
-
-    .skill-item {
-
+    .skill-card {
       padding: 30px 20px;
+      text-align: center;
+
+      background: var(--card);
+
+      border: 1px solid var(--border);
+
+      border-radius: 16px;
+
+      transition: 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--primary);
+      box-shadow: 0 20px 40px rgba(0,245,160,0.08);
+    }
+
+    .skill-icon {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .skill-card h4 {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .skill-card p {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 5px 0 0;
+    }
+
+    /* =====================================================
+       TOOLS
+    ===================================================== */
+
+    .tools-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 50px;
+    }
+
+    .tool-tag {
+      padding: 10px 18px;
+
+      background: rgba(0,245,160,0.05);
+
+      border: 1px solid rgba(0,245,160,0.2);
+
+      color: var(--primary);
+
+      border-radius: 50px;
+
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* =====================================================
+       EXPERIENCE
+    ===================================================== */
+
+    .experience-card {
+      max-width: 900px;
+      margin: 0 auto 25px;
+
+      padding: 30px;
+
+      background: var(--card);
+
+      border: 1px solid var(--border);
+
+      border-radius: 18px;
+
+      transition: 0.3s ease;
+    }
+
+    .experience-card:hover {
+      border-color: rgba(0,245,160,0.4);
+      transform: translateY(-5px);
+    }
+
+    .experience-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .experience-title {
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .experience-company {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .experience-date {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .experience-list {
+      color: var(--muted);
+      font-size: 14px;
+      padding-left: 20px;
+    }
+
+    .experience-list li {
+      margin-bottom: 7px;
+    }
+
+    /* =====================================================
+       PROJECTS
+    ===================================================== */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .project-card {
+      padding: 30px;
+
+      background: var(--card);
+
+      border: 1px solid var(--border);
+
+      border-radius: 18px;
+
+      transition: 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--primary);
+    }
+
+    .project-icon {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      font-size: 21px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .project-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .project-tags span {
+      padding: 5px 10px;
+      background: rgba(0,245,160,0.08);
+      color: var(--primary);
+      border-radius: 5px;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    /* =====================================================
+       EDUCATION
+    ===================================================== */
+
+    .education-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .education-card {
+      padding: 25px;
+
+      display: flex;
+      gap: 20px;
+
+      background: var(--card);
+
+      border: 1px solid var(--border);
+
+      border-radius: 15px;
+    }
+
+    .education-icon {
+      font-size: 35px;
+    }
+
+    .education-card h4 {
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .education-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* =====================================================
+       CONTACT
+    ===================================================== */
+
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+
+      padding: 50px;
 
       text-align: center;
 
       background: var(--card);
 
-      border:
-        1px solid
-        var(--border);
-
-      border-radius: 16px;
-
-      transition: 0.3s;
-
-      cursor: pointer;
-    }
-
-
-    .skill-item:hover {
-
-      transform:
-        translateY(-8px);
-
-      border-color:
-        var(--primary);
-
-      box-shadow:
-        0 15px 40px
-        rgba(0, 245, 160, 0.10);
-    }
-
-
-    .skill-icon {
-
-      font-size: 36px;
-
-      margin-bottom: 15px;
-    }
-
-
-    .skill-name {
-
-      font-size: 14px;
-
-      font-weight: 700;
-    }
-
-
-    /* =========================================
-       TOOLS
-    ========================================= */
-
-    .tools-wrapper {
-
-      display: flex;
-
-      flex-wrap: wrap;
-
-      justify-content: center;
-
-      gap: 12px;
-
-      margin-top: 45px;
-    }
-
-
-    .tech-tag {
-
-      padding: 9px 18px;
-
-      border:
-        1px solid
-        rgba(0, 245, 160, 0.3);
-
-      background:
-        rgba(0, 245, 160, 0.05);
-
-      color:
-        var(--primary);
-
-      border-radius: 30px;
-
-      font-size: 12px;
-
-      font-weight: 700;
-    }
-
-
-    /* =========================================
-       EXPERIENCE TIMELINE
-    ========================================= */
-
-    .timeline {
-
-      max-width: 950px;
-
-      margin: auto;
-
-      position: relative;
-    }
-
-
-    .timeline::before {
-
-      content: '';
-
-      position: absolute;
-
-      left: 50%;
-
-      top: 0;
-
-      bottom: 0;
-
-      width: 2px;
-
-      background:
-        linear-gradient(
-          var(--primary),
-          var(--secondary),
-          var(--accent)
-        );
-    }
-
-
-    .timeline-item {
-
-      display: flex;
-
-      justify-content:
-        space-between;
-
-      position: relative;
-
-      margin-bottom: 60px;
-    }
-
-
-    .timeline-item:nth-child(even) {
-
-      flex-direction: row-reverse;
-    }
-
-
-    .timeline-content {
-
-      width:
-        calc(50% - 40px);
-
-      padding: 30px;
-
-      border:
-        1px solid
-        var(--border);
-
-      background:
-        var(--card);
-
-      border-radius: 16px;
-
-      transition: 0.3s;
-    }
-
-
-    .timeline-content:hover {
-
-      border-color:
-        var(--primary);
-
-      transform:
-        translateY(-5px);
-
-      box-shadow:
-        var(--shadow);
-    }
-
-
-    .timeline-dot {
-
-      position: absolute;
-
-      left: 50%;
-
-      top: 25px;
-
-      transform:
-        translateX(-50%);
-
-      width: 18px;
-
-      height: 18px;
-
-      border-radius: 50%;
-
-      background:
-        var(--primary);
-
-      box-shadow:
-        0 0 0 5px
-        var(--dark);
-    }
-
-
-    .timeline-date {
-
-      display: inline-block;
-
-      padding: 6px 14px;
-
-      background:
-        rgba(0, 245, 160, 0.10);
-
-      color:
-        var(--primary);
+      border: 1px solid var(--border);
 
       border-radius: 20px;
+    }
 
-      font-size: 11px;
-
-      font-weight: 700;
-
+    .contact-box h2 {
+      font-size: 35px;
+      font-weight: 900;
       margin-bottom: 15px;
     }
 
-
-    .timeline-title {
-
-      font-size: 20px;
-
-      font-weight: 800;
-
-      margin-bottom: 5px;
+    .contact-box p {
+      color: var(--muted);
+      margin-bottom: 30px;
     }
 
-
-    .timeline-company {
-
-      color:
-        var(--primary);
-
-      font-size: 14px;
-
-      font-weight: 700;
-
-      margin-bottom: 15px;
-    }
-
-
-    .timeline-description {
-
-      color:
-        var(--muted);
-
-      font-size: 13px;
-
-      line-height: 1.8;
-    }
-
-
-    /* =========================================
-       PROJECTS
-    ========================================= */
-
-    .projects-grid {
-
-      display: grid;
-
-      grid-template-columns:
-        repeat(auto-fit, minmax(280px, 1fr));
-
-      gap: 25px;
-    }
-
-
-    .project-card {
-
-      padding: 30px;
-
-      border:
-        1px solid
-        var(--border);
-
-      background:
-        var(--card);
-
-      border-radius: 18px;
-
-      transition: 0.3s;
-
-      position: relative;
-
-      overflow: hidden;
-    }
-
-
-    .project-card:hover {
-
-      transform:
-        translateY(-8px);
-
-      border-color:
-        var(--primary);
-
-      box-shadow:
-        var(--shadow);
-    }
-
-
-    .project-icon {
-
-      width: 55px;
-
-      height: 55px;
-
+    .contact-details {
       display: flex;
-
-      align-items: center;
-
       justify-content: center;
-
-      border-radius: 12px;
-
-      font-size: 26px;
-
-      background:
-        linear-gradient(
-          135deg,
-          var(--primary),
-          var(--secondary)
-        );
-
-      margin-bottom: 20px;
-    }
-
-
-    .project-title {
-
-      font-size: 20px;
-
-      font-weight: 800;
-
-      margin-bottom: 10px;
-    }
-
-
-    .project-description {
-
-      color:
-        var(--muted);
-
-      font-size: 13px;
-
-      line-height: 1.8;
-
-      margin-bottom: 20px;
-    }
-
-
-    .project-tags {
-
-      display: flex;
-
       flex-wrap: wrap;
-
-      gap: 7px;
-    }
-
-
-    /* =========================================
-       EDUCATION
-    ========================================= */
-
-    .cert-grid {
-
-      display: grid;
-
-      grid-template-columns:
-        repeat(auto-fit, minmax(260px, 1fr));
-
-      gap: 20px;
-    }
-
-
-    .cert-card {
-
-      display: flex;
-
       gap: 15px;
-
-      align-items: center;
-
-      padding: 25px;
-
-      border:
-        1px solid
-        var(--border);
-
-      background:
-        var(--card);
-
-      border-radius: 15px;
-
-      transition: 0.3s;
     }
 
+    .contact-item {
+      padding: 12px 20px;
 
-    .cert-card:hover {
-
-      border-color:
-        var(--primary);
-
-      transform:
-        translateY(-5px);
-    }
-
-
-    .cert-icon {
-
-      font-size: 32px;
-    }
-
-
-    .cert-title {
-
-      font-size: 14px;
-
-      font-weight: 700;
-    }
-
-
-    .cert-org {
-
-      color:
-        var(--muted);
-
-      font-size: 12px;
-    }
-
-
-    /* =========================================
-       CONTACT
-    ========================================= */
-
-    .contact-container {
-
-      max-width: 750px;
-
-      margin: auto;
-    }
-
-
-    .contact-card {
-
-      padding: 40px;
-
-      background:
-        var(--card);
-
-      border:
-        1px solid
-        var(--border);
-
-      border-radius: 20px;
-
-      box-shadow:
-        var(--shadow);
-    }
-
-
-    .contact-info {
-
-      text-align: center;
-
-      margin-bottom: 35px;
-    }
-
-
-    .contact-info p {
-
-      margin-bottom: 10px;
-
-      color:
-        var(--muted);
-    }
-
-
-    .contact-info strong {
-
-      color:
-        var(--primary);
-    }
-
-
-    .contact-info a {
-
-      color:
-        var(--text);
-    }
-
-
-    .form-group {
-
-      margin-bottom: 20px;
-    }
-
-
-    .form-label {
-
-      display: block;
-
-      font-size: 12px;
-
-      font-weight: 700;
-
-      color:
-        var(--muted);
-
-      text-transform: uppercase;
-
-      letter-spacing: 1px;
-
-      margin-bottom: 8px;
-    }
-
-
-    .form-control {
-
-      width: 100%;
-
-      padding: 13px 15px;
-
-      background:
-        rgba(255, 255, 255, 0.03);
-
-      border:
-        1px solid
-        var(--border);
-
-      color:
-        var(--text);
+      border: 1px solid var(--border);
 
       border-radius: 8px;
 
-      font-family:
-        'Poppins',
-        sans-serif;
+      color: white;
 
       font-size: 13px;
     }
 
-
-    .form-control:focus {
-
-      outline: none;
-
-      border-color:
-        var(--primary);
-
-      box-shadow:
-        0 0 0 3px
-        rgba(0, 245, 160, 0.08);
+    .contact-item:hover {
+      border-color: var(--primary);
+      color: var(--primary);
     }
 
-
-    textarea.form-control {
-
-      min-height: 130px;
-
-      resize: vertical;
-    }
-
-
-    /* =========================================
-       SOCIAL
-    ========================================= */
-
-    .social-links {
-
-      display: flex;
-
-      justify-content: center;
-
-      gap: 12px;
-
-      margin-top: 30px;
-    }
-
-
-    .social-link {
-
-      width: 45px;
-
-      height: 45px;
-
-      display: flex;
-
-      align-items: center;
-
-      justify-content: center;
-
-      border:
-        1px solid
-        var(--border);
-
-      border-radius: 50%;
-
-      color:
-        var(--text);
-
-      background:
-        var(--card);
-
-      transition: 0.3s;
-    }
-
-
-    .social-link:hover {
-
-      color:
-        #000;
-
-      background:
-        var(--primary);
-
-      border-color:
-        var(--primary);
-
-      transform:
-        translateY(-5px);
-    }
-
-
-    /* =========================================
+    /* =====================================================
        FOOTER
-    ========================================= */
+    ===================================================== */
 
     footer {
-
       padding: 30px 0;
-
-      border-top:
-        1px solid
-        var(--border);
-
       text-align: center;
 
-      color:
-        var(--muted);
+      border-top: 1px solid var(--border);
 
-      font-size: 12px;
+      color: var(--muted);
+
+      font-size: 13px;
     }
 
-
-    /* =========================================
-       SCROLL TOP
-    ========================================= */
-
-    .scroll-top {
-
-      position: fixed;
-
-      right: 25px;
-
-      bottom: 25px;
-
-      width: 45px;
-
-      height: 45px;
-
-      display: none;
-
-      align-items: center;
-
-      justify-content: center;
-
-      border-radius: 50%;
-
-      background:
-        var(--primary);
-
-      color:
-        #000;
-
-      font-size: 20px;
-
-      font-weight: 700;
-
-      cursor: pointer;
-
-      z-index: 1000;
-    }
-
-
-    .scroll-top.show {
-
-      display: flex;
-    }
-
-
-    /* =========================================
+    /* =====================================================
        RESPONSIVE
-    ========================================= */
+    ===================================================== */
 
-    @media(max-width: 991px) {
+    @media (max-width: 992px) {
 
       .hero {
-
-        text-align: center;
-
-        padding-top: 130px;
+        padding-top: 120px;
       }
 
-
-      .hero-content {
-
-        margin:
-          0 auto
-          50px;
+      .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
 
-
-      .hero-description {
-
-        margin-left: auto;
-
-        margin-right: auto;
+      .projects-grid,
+      .education-grid {
+        grid-template-columns: 1fr;
       }
 
-
-      .profile-frame {
-
-        width: 330px;
-
-        height: 410px;
+      .profile-wrapper {
+        margin-top: 60px;
       }
-
-
-      .profile-stats {
-
-        width: 330px;
-      }
-
-
-      .navbar-collapse {
-
-        margin-top: 20px;
-
-        padding: 20px;
-
-        background:
-          var(--dark-light);
-
-        border-radius: 12px;
-      }
-
 
       .nav-link {
-
-        margin:
-          8px 0;
-      }
-
-
-      .theme-toggle {
-
-        margin:
-          15px 0
-          0;
+        margin-left: 0;
+        padding: 10px 0;
       }
     }
 
+    @media (max-width: 576px) {
 
-    @media(max-width: 767px) {
-
-      section {
-
-        padding: 70px 0;
+      .hero {
+        padding: 110px 0 60px;
       }
 
-
       .hero-title {
-
+        font-size: 48px;
         letter-spacing: -2px;
       }
 
-
-      .profile-frame {
-
-        width: 290px;
-
-        height: 360px;
-      }
-
-
-      .profile-stats {
-
-        width: 290px;
-      }
-
-
-      .timeline::before {
-
-        left: 10px;
-      }
-
-
-      .timeline-item,
-      .timeline-item:nth-child(even) {
-
-        flex-direction: column;
-
-        padding-left: 35px;
-      }
-
-
-      .timeline-content {
-
-        width: 100%;
-      }
-
-
-      .timeline-dot {
-
-        left: 10px;
-
-        transform:
-          translateX(-50%);
-      }
-
-
-      .contact-card {
-
-        padding: 25px 20px;
-      }
-    }
-
-
-    @media(max-width: 480px) {
-
-      .hero {
-
-        padding:
-          120px 0
-          60px;
-      }
-
-
-      .hero-title {
-
-        font-size: 45px;
-      }
-
-
       .hero-subtitle {
-
         font-size: 18px;
       }
 
-
-      .hero-buttons {
-
-        flex-direction: column;
+      .profile-card {
+        height: 400px;
       }
 
-
-      .btn-primary-custom,
-      .btn-outline-custom {
-
-        width: 100%;
+      .profile-wrapper {
+        padding: 10px;
       }
 
-
-      .profile-frame {
-
-        width: 260px;
-
-        height: 330px;
+      .badge-one {
+        left: -5px;
       }
 
+      .badge-two {
+        right: -5px;
+      }
+
+      .badge-three {
+        left: -5px;
+      }
+
+      .skills-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
 
       .profile-stats {
-
-        width: 260px;
+        grid-template-columns: 1fr;
       }
 
-
-      .stat-number {
-
-        font-size: 18px;
-      }
-
-
-      .stat-label {
-
-        font-size: 8px;
+      .contact-box {
+        padding: 30px 20px;
       }
     }
 
   </style>
-
 </head>
-
 
 <body>
 
-
-  <!-- BACKGROUND -->
-
-  <div class="grid-background"></div>
-
-  <div class="orb orb-1"></div>
-
-  <div class="orb orb-2"></div>
+<!-- Background -->
+<div class="grid-background"></div>
+<div class="glow glow-one"></div>
+<div class="glow glow-two"></div>
 
 
+<!-- =====================================================
+     NAVIGATION
+===================================================== -->
 
-  <!-- =========================
-       NAVBAR
-  ========================== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="navbar">
 
-  <nav class="navbar navbar-expand-lg fixed-top"
-       id="navbar">
+  <div class="container">
 
-    <div class="container">
+    <a class="navbar-brand" href="#home">
+      KHOOSHBU<span>.</span>QA
+    </a>
 
-      <a class="navbar-brand"
-         href="#home">
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarMenu"
+    >
+      <span style="color:white;font-size:25px;">☰</span>
+    </button>
 
-        KHOOSHBU<span class="brand-dot">.</span>QA
+    <div class="collapse navbar-collapse" id="navbarMenu">
 
-      </a>
+      <ul class="navbar-nav ms-auto">
 
+        <li class="nav-item">
+          <a class="nav-link" href="#home">Home</a>
+        </li>
 
-      <button class="navbar-toggler"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#navbarNav">
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
 
-        <span style="color:var(--text);font-size:24px;">
-          ☰
-        </span>
+        <li class="nav-item">
+          <a class="nav-link" href="#experience">Experience</a>
+        </li>
 
-      </button>
+        <li class="nav-item">
+          <a class="nav-link" href="#projects">Projects</a>
+        </li>
 
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
 
-      <div class="collapse navbar-collapse"
-           id="navbarNav">
-
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-
-          <li class="nav-item">
-
-            <a class="nav-link"
-               href="#home">
-
-              Home
-
-            </a>
-
-          </li>
-
-
-          <li class="nav-item">
-
-            <a class="nav-link"
-               href="#skills">
-
-              Skills
-
-            </a>
-
-          </li>
-
-
-          <li class="nav-item">
-
-            <a class="nav-link"
-               href="#experience">
-
-              Experience
-
-            </a>
-
-          </li>
-
-
-          <li class="nav-item">
-
-            <a class="nav-link"
-               href="#projects">
-
-              Projects
-
-            </a>
-
-          </li>
-
-
-          <li class="nav-item">
-
-            <a class="nav-link"
-               href="#contact">
-
-              Contact
-
-            </a>
-
-          </li>
-
-
-          <li class="nav-item">
-
-            <button class="theme-toggle"
-                    id="themeToggle">
-
-              🌙
-
-            </button>
-
-          </li>
-
-        </ul>
-
-      </div>
+      </ul>
 
     </div>
-
-  </nav>
-
-
-
-  <!-- =========================
-       HERO
-  ========================== -->
-
-  <section class="hero"
-           id="home">
-
-    <div class="container">
-
-      <div class="row align-items-center">
-
-
-        <!-- LEFT CONTENT -->
-
-        <div class="col-lg-7">
-
-          <div class="hero-content">
-
-            <div class="hero-label">
-
-              👋 Hello, I'm
-
-            </div>
-
-
-            <h1 class="hero-title">
-
-              Khooshbu
-
-              <br>
-
-              <span class="gradient-text">
-
-                Bhusakhare
-
-              </span>
-
-            </h1>
-
-
-            <p class="hero-subtitle">
-
-              Quality Analyst
-
-              <span style="color:var(--primary);">
-
-                |
-
-              </span>
-
-              Manual & Automation Testing
-
-            </p>
-
-
-            <p class="hero-description">
-
-              Quality Analyst with
-
-              <span class="highlight">
-
-                6+ years
-
-              </span>
-
-              of professional experience in Manual and Automation Testing.
-
-              Experienced in Functional, Regression, UI/UX, Smoke, Sanity,
-
-              Black Box, UAT, API, Database and Performance Testing for web
-
-              and mobile applications.
-
-            </p>
-
-
-            <div class="d-flex gap-3 flex-wrap hero-buttons">
-
-              <a href="#contact"
-                 class="btn-primary-custom">
-
-                Get In Touch
-
-              </a>
-
-
-              <a href="#experience"
-                 class="btn-outline-custom">
-
-                View Experience
-
-              </a>
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <!-- RIGHT PROFILE -->
-
-        <div class="col-lg-5 mt-5 mt-lg-0">
-
-          <div class="profile-container">
-
-
-            <div class="profile-frame">
-
-              <div class="profile-image">
-
-                <!--
-                  IMPORTANT:
-                  Keep profile.jpg in the same folder
-                  as index.html
-                -->
-
-                <img src="profile.jpg"
-                     alt="Khooshbu Bhusakhare">
-
-              </div>
-
-            </div>
-
-
-            <!-- STATS -->
-
-            <div class="profile-stats">
-
-
-              <div class="stat-box">
-
-                <span class="stat-number">
-
-                  6+
-
-                </span>
-
-                <span class="stat-label">
-
-                  Years Experience
-
-                </span>
-
-              </div>
-
-
-              <div class="stat-box">
-
-                <span class="stat-number">
-
-                  3
-
-                </span>
-
-                <span class="stat-label">
-
-                  Companies
-
-                </span>
-
-              </div>
-
-
-              <div class="stat-box">
-
-                <span class="stat-number">
-
-                  10+
-
-                </span>
-
-                <span class="stat-label">
-
-                  Tools
-
-                </span>
-
-              </div>
-
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- =========================
-       SKILLS
-  ========================== -->
-
-  <section id="skills">
-
-    <div class="container">
-
-
-      <div class="section-header">
-
-        <div class="section-number">
-
-          What I Do
-
-        </div>
-
-
-        <h2 class="section-title">
-
-          Skills & Expertise
-
-        </h2>
-
-
-        <p class="section-subtitle">
-
-          Testing techniques and methodologies I use to ensure software quality.
-
-        </p>
-
-      </div>
-
-
-
-      <div class="skills-grid">
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            🔍
-
-          </div>
-
-          <div class="skill-name">
-
-            Manual Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            🤖
-
-          </div>
-
-          <div class="skill-name">
-
-            Automation Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            ⚙️
-
-          </div>
-
-          <div class="skill-name">
-
-            Functional Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            🔄
-
-          </div>
-
-          <div class="skill-name">
-
-            Regression Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            💨
-
-          </div>
-
-          <div class="skill-name">
-
-            Smoke & Sanity
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            📦
-
-          </div>
-
-          <div class="skill-name">
-
-            Black Box Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            ✅
-
-          </div>
-
-          <div class="skill-name">
-
-            UAT Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            📱
-
-          </div>
-
-          <div class="skill-name">
-
-            Mobile Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            🌐
-
-          </div>
-
-          <div class="skill-name">
-
-            Web Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            🔌
-
-          </div>
-
-          <div class="skill-name">
-
-            API Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            🗄️
-
-          </div>
-
-          <div class="skill-name">
-
-            Database Testing
-
-          </div>
-
-        </div>
-
-
-        <div class="skill-item">
-
-          <div class="skill-icon">
-
-            ⚡
-
-          </div>
-
-          <div class="skill-name">
-
-            Performance Testing
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-
-
-      <!-- TOOLS -->
-
-      <div class="tools-wrapper">
-
-
-        <span class="tech-tag">
-
-          🐛 JIRA
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          📋 TestRail
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          ⚡ Zephyr
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          📮 Postman
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          🗄️ MySQL
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          ⚙️ JMeter
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          🤖 Selenium
-
-        </span>
-
-
-        <span class="tech-tag">
-
-          ☕ Java
-
-        </span>
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- =========================
-       EXPERIENCE
-  ========================== -->
-
-  <section id="experience">
-
-    <div class="container">
-
-
-      <div class="section-header">
-
-        <div class="section-number">
-
-          Career Path
-
-        </div>
-
-
-        <h2 class="section-title">
-
-          Work Experience
-
-        </h2>
-
-
-        <p class="section-subtitle">
-
-          My professional journey in Quality Assurance.
-
-        </p>
-
-      </div>
-
-
-
-      <div class="timeline">
-
-
-        <!-- JOB 1 -->
-
-        <div class="timeline-item">
-
-          <div class="timeline-dot"></div>
-
-
-          <div class="timeline-content">
-
-            <span class="timeline-date">
-
-              Apr 2023 – Present
-
-            </span>
-
-
-            <h3 class="timeline-title">
-
-              Quality Analyst Associate
-
-            </h3>
-
-
-            <div class="timeline-company">
-
-              Novora Technology • Bengaluru
-
-            </div>
-
-
-            <p class="timeline-description">
-
-              • Performed end-to-end testing for web and mobile applications.
-
-              <br>
-
-              • Designed and executed test cases based on BRDs.
-
-              <br>
-
-              • Reported, tracked and retested defects using JIRA.
-
-              <br>
-
-              • Conducted Functional, System, Regression, Smoke, Sanity and UAT testing.
-
-              <br>
-
-              • Performed UI/UX and Black Box testing.
-
-              <br>
-
-              • Performed database testing using MySQL.
-
-              <br>
-
-              • Conducted API testing using Postman.
-
-              <br>
-
-              • Managed test cases using TestRail and Zephyr.
-
-              <br>
-
-              • Participated in Agile testing activities.
-
-              <br>
-
-              • Performed risk analysis to improve test coverage.
-
-            </p>
-
-          </div>
-
-        </div>
-
-
-
-        <!-- JOB 2 -->
-
-        <div class="timeline-item">
-
-          <div class="timeline-dot"></div>
-
-
-          <div class="timeline-content">
-
-            <span class="timeline-date">
-
-              May 2019 – Nov 2021
-
-            </span>
-
-
-            <h3 class="timeline-title">
-
-              Associate – QA
-
-            </h3>
-
-
-            <div class="timeline-company">
-
-              Genpact • India
-
-            </div>
-
-
-            <p class="timeline-description">
-
-              • Performed manual and automation testing for web applications.
-
-              <br>
-
-              • Executed Functional, Smoke, Sanity, System and Regression testing.
-
-              <br>
-
-              • Designed and maintained test cases.
-
-              <br>
-
-              • Conducted Black Box testing.
-
-              <br>
-
-              • Identified and tracked defects using JIRA.
-
-              <br>
-
-              • Participated in Agile sprints.
-
-              <br>
-
-              • Contributed to Test Plan, RTM and Test Completion Reports.
-
-              <br>
-
-              • Analyzed business and technical requirements.
-
-            </p>
-
-          </div>
-
-        </div>
-
-
-
-        <!-- JOB 3 -->
-
-        <div class="timeline-item">
-
-          <div class="timeline-dot"></div>
-
-
-          <div class="timeline-content">
-
-            <span class="timeline-date">
-
-              Jan 2018 – Jan 2019
-
-            </span>
-
-
-            <h3 class="timeline-title">
-
-              Associate
-
-            </h3>
-
-
-            <div class="timeline-company">
-
-              Cognizant Technology Solutions • India
-
-            </div>
-
-
-            <p class="timeline-description">
-
-              • Provided L1 support through calls and chat.
-
-              <br>
-
-              • Managed incidents and service requests.
-
-              <br>
-
-              • Ensured SLA compliance.
-
-              <br>
-
-              • Handled access management.
-
-              <br>
-
-              • Created and routed high-priority tickets.
-
-            </p>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- =========================
-       PROJECTS
-  ========================== -->
-
-  <section id="projects">
-
-    <div class="container">
-
-
-      <div class="section-header">
-
-        <div class="section-number">
-
-          My Work
-
-        </div>
-
-
-        <h2 class="section-title">
-
-          Domain Expertise
-
-        </h2>
-
-
-        <p class="section-subtitle">
-
-          Key testing areas and project contributions.
-
-        </p>
-
-      </div>
-
-
-
-      <div class="projects-grid">
-
-
-        <div class="project-card">
-
-          <div class="project-icon">
-
-            🎪
-
-          </div>
-
-
-          <h3 class="project-title">
-
-            MICE Platform
-
-          </h3>
-
-
-          <p class="project-description">
-
-            Quality assurance for Meetings, Incentives, Conferences and Exhibitions platforms, ensuring end-to-end functionality, UI/UX quality and data integrity.
-
-          </p>
-
-
-          <div class="project-tags">
-
-            <span class="tech-tag">
-
-              Functional
-
-            </span>
-
-            <span class="tech-tag">
-
-              UAT
-
-            </span>
-
-            <span class="tech-tag">
-
-              Mobile
-
-            </span>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="project-card">
-
-          <div class="project-icon">
-
-            🛡️
-
-          </div>
-
-
-          <h3 class="project-title">
-
-            Insurance Domain
-
-          </h3>
-
-
-          <p class="project-description">
-
-            Testing of insurance web applications covering business workflows, data validation, regression testing and application quality.
-
-          </p>
-
-
-          <div class="project-tags">
-
-            <span class="tech-tag">
-
-              Regression
-
-            </span>
-
-            <span class="tech-tag">
-
-              MySQL
-
-            </span>
-
-            <span class="tech-tag">
-
-              JIRA
-
-            </span>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="project-card">
-
-          <div class="project-icon">
-
-            🔌
-
-          </div>
-
-
-          <h3 class="project-title">
-
-            API Testing
-
-          </h3>
-
-
-          <p class="project-description">
-
-            REST API testing using Postman, validating request and response payloads, authentication, status codes and error handling.
-
-          </p>
-
-
-          <div class="project-tags">
-
-            <span class="tech-tag">
-
-              Postman
-
-            </span>
-
-            <span class="tech-tag">
-
-              REST API
-
-            </span>
-
-            <span class="tech-tag">
-
-              JSON
-
-            </span>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="project-card">
-
-          <div class="project-icon">
-
-            ⚡
-
-          </div>
-
-
-          <h3 class="project-title">
-
-            Performance Testing
-
-          </h3>
-
-
-          <p class="project-description">
-
-            Load and performance testing using JMeter to validate system behaviour and identify potential performance bottlenecks.
-
-          </p>
-
-
-          <div class="project-tags">
-
-            <span class="tech-tag">
-
-              JMeter
-
-            </span>
-
-            <span class="tech-tag">
-
-              Load Testing
-
-            </span>
-
-            <span class="tech-tag">
-
-              Performance
-
-            </span>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- =========================
-       EDUCATION
-  ========================== -->
-
-  <section id="education">
-
-    <div class="container">
-
-
-      <div class="section-header">
-
-        <div class="section-number">
-
-          Achievements
-
-        </div>
-
-
-        <h2 class="section-title">
-
-          Education & Certifications
-
-        </h2>
-
-      </div>
-
-
-
-      <div class="cert-grid">
-
-
-        <div class="cert-card">
-
-          <div class="cert-icon">
-
-            🎓
-
-          </div>
-
-
-          <div>
-
-            <div class="cert-title">
-
-              B.Sc (2016)
-
-            </div>
-
-
-            <div class="cert-org">
-
-              IGKV, Raipur — 73.6%
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="cert-card">
-
-          <div class="cert-icon">
-
-            🏅
-
-          </div>
-
-
-          <div>
-
-            <div class="cert-title">
-
-              Manual & Automation Testing
-
-            </div>
-
-
-            <div class="cert-org">
-
-              4-Month Professional Program
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="cert-card">
-
-          <div class="cert-icon">
-
-            🚀
-
-          </div>
-
-
-          <div>
-
-            <div class="cert-title">
-
-              Agile Scrum Foundation
-
-            </div>
-
-
-            <div class="cert-org">
-
-              Agile Methodology Certification
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-
-        <div class="cert-card">
-
-          <div class="cert-icon">
-
-            🤖
-
-          </div>
-
-
-          <div>
-
-            <div class="cert-title">
-
-              Selenium + Java
-
-            </div>
-
-
-            <div class="cert-org">
-
-              Automation Testing — Learning
-
-            </div>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- =========================
-       CONTACT
-  ========================== -->
-
-  <section id="contact">
-
-    <div class="container">
-
-
-      <div class="section-header">
-
-        <div class="section-number">
-
-          Get In Touch
-
-        </div>
-
-
-        <h2 class="section-title">
-
-          Let's Work Together
-
-        </h2>
-
-
-        <p class="section-subtitle">
-
-          Have a QA opportunity or project? Let's connect.
-
-        </p>
-
-      </div>
-
-
-
-      <div class="contact-container">
-
-
-        <div class="contact-card">
-
-
-          <div class="contact-info">
-
-            <p>
-
-              <strong>📧 Email:</strong>
-
-              <a href="mailto:bhusakharekhooshbu@gmail.com">
-
-                bhusakharekhooshbu@gmail.com
-
-              </a>
-
-            </p>
-
-
-            <p>
-
-              <strong>📱 Phone:</strong>
-
-              <a href="tel:+919513072052">
-
-                +91 9513072052
-
-              </a>
-
-            </p>
-
-
-            <p>
-
-              <strong>📍 Location:</strong>
-
-              Bengaluru, India
-
-            </p>
-
-          </div>
-
-
-
-          <form id="contactForm">
-
-
-            <div class="form-group">
-
-              <label class="form-label">
-
-                Your Name
-
-              </label>
-
-
-              <input type="text"
-                     class="form-control"
-                     placeholder="Your Name"
-                     required>
-
-            </div>
-
-
-
-            <div class="form-group">
-
-              <label class="form-label">
-
-                Your Email
-
-              </label>
-
-
-              <input type="email"
-                     class="form-control"
-                     placeholder="your@email.com"
-                     required>
-
-            </div>
-
-
-
-            <div class="form-group">
-
-              <label class="form-label">
-
-                Subject
-
-              </label>
-
-
-              <input type="text"
-                     class="form-control"
-                     placeholder="QA Opportunity"
-                     required>
-
-            </div>
-
-
-
-            <div class="form-group">
-
-              <label class="form-label">
-
-                Message
-
-              </label>
-
-
-              <textarea class="form-control"
-                        placeholder="Write your message..."
-                        required></textarea>
-
-            </div>
-
-
-
-            <button type="submit"
-                    class="btn-primary-custom w-100">
-
-              Send Message
-
-            </button>
-
-
-          </form>
-
-
-          <div class="social-links">
-
-
-            <a href="mailto:bhusakharekhooshbu@gmail.com"
-               class="social-link">
-
-              📧
-
-            </a>
-
-
-            <a href="https://www.linkedin.com/in/khooshbubhusakhare"
-               target="_blank"
-               class="social-link">
-
-              💼
-
-            </a>
-
-
-            <a href="tel:+919513072052"
-               class="social-link">
-
-              📱
-
-            </a>
-
-
-          </div>
-
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-
-  <!-- =========================
-       FOOTER
-  ========================== -->
-
-  <footer>
-
-    <div class="container">
-
-      © <span id="year"></span>
-
-      Khooshbu Bhusakhare
-
-      · Quality Analyst
-
-      · Bengaluru, India 💚
-
-    </div>
-
-  </footer>
-
-
-
-  <!-- SCROLL TOP -->
-
-  <div class="scroll-top"
-       id="scrollTop">
-
-    ↑
 
   </div>
 
+</nav>
 
 
-  <!-- BOOTSTRAP -->
+<!-- =====================================================
+     HERO
+===================================================== -->
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-  </script>
+<section class="hero" id="home">
+
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <!-- LEFT -->
+
+      <div class="col-lg-7">
+
+        <div class="hero-content">
+
+          <div class="hello-badge">
+            👋 Hello, I'm
+          </div>
+
+          <h1 class="hero-title">
+
+            Khooshbu
+            <br>
+
+            <span class="gradient-text">
+              Bhusakhare
+            </span>
+
+          </h1>
+
+          <div class="hero-subtitle">
+            Quality Analyst | Manual & Automation Testing
+          </div>
+
+          <p class="hero-description">
+
+            Quality Analyst with
+            <strong>6+ years</strong>
+            of professional experience in Manual and Automation Testing.
+
+            Specializing in Functional, Regression, UI/UX, Smoke,
+            Black Box, API, Database, and UAT testing for web and
+            mobile applications.
+
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="#contact" class="btn-main">
+              Get In Touch
+            </a>
+
+            <a href="#experience" class="btn-secondary">
+              View Experience
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
 
 
+      <!-- RIGHT PROFILE -->
 
-  <script>
+      <div class="col-lg-5">
 
+        <div class="profile-wrapper">
 
-    /* =========================================
-       YEAR
-    ========================================= */
+          <!-- Floating badges -->
 
-    document.getElementById("year")
-      .textContent =
-      new Date().getFullYear();
+          <div class="qa-badge badge-one">
+            🔍 <span>QA Testing</span>
+          </div>
 
+          <div class="qa-badge badge-two">
+            🐛 <span>Bug Hunter</span>
+          </div>
 
-
-    /* =========================================
-       THEME TOGGLE
-    ========================================= */
-
-    const themeToggle =
-      document.getElementById("themeToggle");
-
-
-    themeToggle.addEventListener(
-      "click",
-      function () {
-
-        document.body.classList.toggle(
-          "light-mode"
-        );
+          <div class="qa-badge badge-three">
+            ✅ <span>Quality First</span>
+          </div>
 
 
-        const isLight =
-          document.body.classList.contains(
-            "light-mode"
-          );
+          <!-- PROFILE CARD -->
+
+          <div class="profile-card">
+
+            <!-- IMPORTANT:
+                 Keep profile.jpg here.
+                 Do NOT add profile.jpg as a CSS background.
+            -->
+
+            <img
+              src="profile.jpg"
+              alt="Khooshbu Bhusakhare - Quality Analyst"
+            />
+
+            <div class="profile-info">
+
+              <h3>
+                Khooshbu Bhusakhare
+              </h3>
+
+              <p>
+                Quality Analyst
+              </p>
+
+            </div>
+
+          </div>
 
 
-        themeToggle.textContent =
-          isLight
-            ? "☀️"
-            : "🌙";
+          <!-- STATS -->
 
-      }
-    );
+          <div class="profile-stats">
+
+            <div class="stat-box">
+
+              <span class="stat-number">
+                6+
+              </span>
+
+              <span class="stat-label">
+                Years Exp
+              </span>
+
+            </div>
 
 
+            <div class="stat-box">
 
-    /* =========================================
-       NAVBAR SCROLL
-    ========================================= */
+              <span class="stat-number">
+                3
+              </span>
 
-    const navbar =
-      document.getElementById("navbar");
+              <span class="stat-label">
+                Companies
+              </span>
+
+            </div>
 
 
-    window.addEventListener(
-      "scroll",
-      function () {
+            <div class="stat-box">
 
-        if (window.scrollY > 50) {
+              <span class="stat-number">
+                10+
+              </span>
 
-          navbar.classList.add(
-            "scrolled"
-          );
+              <span class="stat-label">
+                Tools
+              </span>
 
-        } else {
+            </div>
 
-          navbar.classList.remove(
-            "scrolled"
-          );
+          </div>
 
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     SKILLS
+===================================================== -->
+
+<section id="skills">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        What I Do
+      </div>
+
+      <h2 class="section-title">
+        Skills & Expertise
+      </h2>
+
+      <p class="section-description">
+        Testing techniques and tools I use to ensure
+        quality at every stage of the software lifecycle.
+      </p>
+
+    </div>
+
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-icon">🔍</div>
+        <h4>Manual Testing</h4>
+        <p>End-to-end application testing</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🤖</div>
+        <h4>Automation Testing</h4>
+        <p>Selenium & Java</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">⚙️</div>
+        <h4>Functional Testing</h4>
+        <p>Requirement validation</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🔄</div>
+        <h4>Regression Testing</h4>
+        <p>Release validation</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">📱</div>
+        <h4>Mobile Testing</h4>
+        <p>Mobile application testing</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🌐</div>
+        <h4>Web Testing</h4>
+        <p>Cross-browser testing</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🔌</div>
+        <h4>API Testing</h4>
+        <p>REST API validation</p>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">🗄️</div>
+        <h4>Database Testing</h4>
+        <p>MySQL data validation</p>
+      </div>
+
+    </div>
+
+
+    <!-- TOOLS -->
+
+    <div class="tools-wrapper">
+
+      <span class="tool-tag">JIRA</span>
+      <span class="tool-tag">TestRail</span>
+      <span class="tool-tag">Zephyr</span>
+      <span class="tool-tag">Postman</span>
+      <span class="tool-tag">MySQL</span>
+      <span class="tool-tag">JMeter</span>
+      <span class="tool-tag">Selenium</span>
+      <span class="tool-tag">Java</span>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     EXPERIENCE
+===================================================== -->
+
+<section id="experience">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Career Path
+      </div>
+
+      <h2 class="section-title">
+        Work Experience
+      </h2>
+
+      <p class="section-description">
+        My professional journey in Quality Assurance.
+      </p>
+
+    </div>
+
+
+    <!-- EXPERIENCE 1 -->
+
+    <div class="experience-card">
+
+      <div class="experience-top">
+
+        <div>
+
+          <div class="experience-title">
+            Quality Analyst Associate
+          </div>
+
+          <div class="experience-company">
+            Novora Technology · Bengaluru
+          </div>
+
+        </div>
+
+        <div class="experience-date">
+          Apr 2023 – Present
+        </div>
+
+      </div>
+
+
+      <ul class="experience-list">
+
+        <li>
+          Performed end-to-end testing for web and mobile applications.
+        </li>
+
+        <li>
+          Designed and executed test cases based on BRDs.
+        </li>
+
+        <li>
+          Conducted Functional, Regression, Smoke, Sanity and UAT testing.
+        </li>
+
+        <li>
+          Performed API testing using Postman.
+        </li>
+
+        <li>
+          Performed database testing using MySQL.
+        </li>
+
+        <li>
+          Reported and tracked defects using JIRA.
+        </li>
+
+        <li>
+          Managed test cases using TestRail and Zephyr.
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- EXPERIENCE 2 -->
+
+    <div class="experience-card">
+
+      <div class="experience-top">
+
+        <div>
+
+          <div class="experience-title">
+            Associate – QA
+          </div>
+
+          <div class="experience-company">
+            Genpact · India
+          </div>
+
+        </div>
+
+        <div class="experience-date">
+          May 2019 – Nov 2021
+        </div>
+
+      </div>
+
+
+      <ul class="experience-list">
+
+        <li>
+          Performed manual and automation testing for web applications.
+        </li>
+
+        <li>
+          Executed Functional, Smoke, Sanity and Regression testing.
+        </li>
+
+        <li>
+          Designed and maintained test cases.
+        </li>
+
+        <li>
+          Performed black-box testing.
+        </li>
+
+        <li>
+          Managed defects using JIRA.
+        </li>
+
+        <li>
+          Participated in Agile sprints.
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- EXPERIENCE 3 -->
+
+    <div class="experience-card">
+
+      <div class="experience-top">
+
+        <div>
+
+          <div class="experience-title">
+            Associate
+          </div>
+
+          <div class="experience-company">
+            Cognizant Technology Solutions · India
+          </div>
+
+        </div>
+
+        <div class="experience-date">
+          Jan 2018 – Jan 2019
+        </div>
+
+      </div>
+
+
+      <ul class="experience-list">
+
+        <li>
+          Provided L1 support through calls and chat.
+        </li>
+
+        <li>
+          Managed incidents and service requests.
+        </li>
+
+        <li>
+          Handled access management.
+        </li>
+
+        <li>
+          Created and routed high-priority tickets.
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     PROJECTS
+===================================================== -->
+
+<section id="projects">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        My Work
+      </div>
+
+      <h2 class="section-title">
+        Domain Expertise
+      </h2>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+      <div class="project-card">
+
+        <div class="project-icon">
+          🎪
+        </div>
+
+        <h3>
+          MICE Platform
+        </h3>
+
+        <p>
+          Quality assurance for Meetings, Incentives,
+          Conferences and Exhibitions platforms with
+          end-to-end functional and UI testing.
+        </p>
+
+        <div class="project-tags">
+          <span>Functional</span>
+          <span>UAT</span>
+          <span>Mobile</span>
+        </div>
+
+      </div>
+
+
+      <div class="project-card">
+
+        <div class="project-icon">
+          🛡️
+        </div>
+
+        <h3>
+          Insurance Domain
+        </h3>
+
+        <p>
+          Comprehensive testing of insurance applications
+          including workflows, data validation and regression testing.
+        </p>
+
+        <div class="project-tags">
+          <span>Regression</span>
+          <span>MySQL</span>
+          <span>JIRA</span>
+        </div>
+
+      </div>
+
+
+      <div class="project-card">
+
+        <div class="project-icon">
+          🔌
+        </div>
+
+        <h3>
+          API Testing
+        </h3>
+
+        <p>
+          REST API testing using Postman with validation
+          of request, response, authentication and error handling.
+        </p>
+
+        <div class="project-tags">
+          <span>Postman</span>
+          <span>REST API</span>
+          <span>JSON</span>
+        </div>
+
+      </div>
+
+
+      <div class="project-card">
+
+        <div class="project-icon">
+          ⚡
+        </div>
+
+        <h3>
+          Performance Testing
+        </h3>
+
+        <p>
+          Load and performance testing using JMeter
+          to validate application stability and scalability.
+        </p>
+
+        <div class="project-tags">
+          <span>JMeter</span>
+          <span>Load Testing</span>
+          <span>Performance</span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     EDUCATION
+===================================================== -->
+
+<section>
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <div class="section-label">
+        Achievements
+      </div>
+
+      <h2 class="section-title">
+        Education & Certifications
+      </h2>
+
+    </div>
+
+
+    <div class="education-grid">
+
+      <div class="education-card">
+
+        <div class="education-icon">
+          🎓
+        </div>
+
+        <div>
+
+          <h4>
+            B.Sc (2016)
+          </h4>
+
+          <p>
+            IGKV, Raipur — 73.6%
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="education-card">
+
+        <div class="education-icon">
+          🏅
+        </div>
+
+        <div>
+
+          <h4>
+            Manual Automation Testing
+          </h4>
+
+          <p>
+            4-Month Professional Program
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="education-card">
+
+        <div class="education-icon">
+          🚀
+        </div>
+
+        <div>
+
+          <h4>
+            Agile Scrum Foundation
+          </h4>
+
+          <p>
+            Agile Methodology Certification
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="education-card">
+
+        <div class="education-icon">
+          🤖
+        </div>
+
+        <div>
+
+          <h4>
+            Automation Testing
+          </h4>
+
+          <p>
+            Selenium + Java — In Progress
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONTACT
+===================================================== -->
+
+<section id="contact">
+
+  <div class="container">
+
+    <div class="contact-box">
+
+      <h2>
+        Let's Work Together
+      </h2>
+
+      <p>
+        Have a QA opportunity or project?
+        Let's connect and discuss how I can contribute.
+      </p>
+
+
+      <div class="contact-details">
+
+        <a
+          class="contact-item"
+          href="mailto:bhusakharekhooshbu@gmail.com"
+        >
+          📧 bhusakharekhooshbu@gmail.com
+        </a>
+
+        <a
+          class="contact-item"
+          href="tel:+919513072052"
+        >
+          📱 +91 9513072052
+        </a>
+
+        <a
+          class="contact-item"
+          href="https://www.linkedin.com/in/khooshbubhusakhare"
+          target="_blank"
+        >
+          💼 LinkedIn
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+  <div class="container">
+
+    © <span id="year"></span>
+    Khooshbu Bhusakhare · Quality Analyst · Bengaluru, India
+
+  </div>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+
+  /* YEAR */
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+  /* NAVBAR */
+
+  const navbar =
+    document.getElementById("navbar");
+
+  window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 50) {
+
+      navbar.classList.add("scrolled");
+
+    } else {
+
+      navbar.classList.remove("scrolled");
+
+    }
+
+  });
+
+
+  /* CLOSE MOBILE NAVIGATION */
+
+  document.querySelectorAll(".nav-link").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+      const menu =
+        document.getElementById("navbarMenu");
+
+      if (menu.classList.contains("show")) {
+
+        const bsCollapse =
+          bootstrap.Collapse.getInstance(menu);
+
+        if (bsCollapse) {
+          bsCollapse.hide();
         }
 
       }
-    );
+
+    });
+
+  });
 
 
-
-    /* =========================================
-       SCROLL TOP
-    ========================================= */
-
-    const scrollTop =
-      document.getElementById(
-        "scrollTop"
-      );
-
-
-    window.addEventListener(
-      "scroll",
-      function () {
-
-        if (window.scrollY > 500) {
-
-          scrollTop.classList.add(
-            "show"
-          );
-
-        } else {
-
-          scrollTop.classList.remove(
-            "show"
-          );
-
-        }
-
-      }
-    );
-
-
-    scrollTop.addEventListener(
-      "click",
-      function () {
-
-        window.scrollTo({
-
-          top: 0,
-
-          behavior: "smooth"
-
-        });
-
-      }
-    );
-
-
-
-    /* =========================================
-       CONTACT FORM
-    ========================================= */
-
-    document
-      .getElementById("contactForm")
-      .addEventListener(
-        "submit",
-        function (event) {
-
-          event.preventDefault();
-
-
-          alert(
-            "Thank you for contacting me! I will get back to you soon."
-          );
-
-
-          this.reset();
-
-        }
-      );
-
-
-
-    /* =========================================
-       CLOSE MOBILE NAVBAR
-    ========================================= */
-
-    document
-      .querySelectorAll(
-        ".nav-link"
-      )
-      .forEach(
-        link => {
-
-          link.addEventListener(
-            "click",
-            function () {
-
-              const navbarCollapse =
-                document.getElementById(
-                  "navbarNav"
-                );
-
-
-              if (
-                navbarCollapse.classList.contains(
-                  "show"
-                )
-              ) {
-
-                const bsCollapse =
-                  bootstrap.Collapse
-                    .getInstance(
-                      navbarCollapse
-                    );
-
-
-                if (bsCollapse) {
-
-                  bsCollapse.hide();
-
-                }
-
-              }
-
-            }
-          );
-
-        }
-      );
-
-  </script>
-
+</script>
 
 </body>
-
 </html>
